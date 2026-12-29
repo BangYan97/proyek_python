@@ -20,3 +20,4 @@ pip install -r requirements.txt
 python main.py
 
 ```
+9. Timer / Pomodoro (`pomodoro.py`) - Timer fokus kerja dan istirahat dengan hitung mundur interaktif di terminal.
