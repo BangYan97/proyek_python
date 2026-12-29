@@ -35,13 +35,13 @@ def tampilkan_menu():
     table.add_row("3", "Buat Password", "buat_password.py")
     table.add_row("4", "Cek Profil GitHub", "cek_github.py")
     table.add_row("5", "Cek Cuaca", "cek_cuaca.py")
+    table.add_row("6", "Catatan / To-Do List", "catatan.py")
     table.add_row("0", "Keluar", "-")
 
     console.print(Panel(table, border_style="green", expand=False))
 
     pilihan = Prompt.ask(
-        "\nPilih menu", choices=["0", "1", "2", "3", "4", "5"], default="0"
-    )
+    "\nPilih menu", choices=["0", "1", "2", "3", "4", "5", "6"], default="0")
 
     if pilihan == "1":
       jalankan_script("kalkulator.py")
@@ -53,6 +53,8 @@ def tampilkan_menu():
       jalankan_script("cek_github.py")
     elif pilihan == "5":
       jalankan_script("cek_cuaca.py")
+    elif pilihan == "6":
+        jalankan_script("catatan.py")
     elif pilihan == "0":
       console.print("[bold green]Terima kasih! Sampai jumpa.[/bold green]")
       break
