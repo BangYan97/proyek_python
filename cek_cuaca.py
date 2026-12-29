@@ -1,45 +1,26 @@
-import subprocess
+import requests
+from rich.console import Console
+from rich.panel import Panel
+from rich.prompt import Prompt
 
-print("=== Cek Cuaca Real-Time ===")
-kota = input("Masukkan nama kota (Enter untuk Bima): ").strip()
-if not kota:
-    kota = "Bima"
+console = Console()
+kota = Prompt.ask("Masukkan nama kota/kecamatan", default="Soromandi")
 
-kota_url = kota.replace(" ", "+")
-url = f"https://wttr.in/{kota_url}?format=j1"
+with console.status(f"[bold cyan]Mengecek cuaca di {kota}...[/bold cyan]"):
+    res = requests.get(f"https://wttr.in/{kota}?format=j1")
 
-jq_filter = (
-    r'.current_condition[0] | '
-    r'"Lokasi      : \(input_filename // "")" , '
-    r'"Kondisi     : \(.weatherDesc[0].value)", '
-    r'"Suhu        : \(.temp_C) °C (Terasa \(.FeelsLikeC) °C)", '
-    r'"Kelembapan  : \(.humidity)%", '
-    r'"Angin       : \(.windspeedKmph) km/jam"'
-)
+if res.status_code == 200:
+    data = res.json()["current_condition"][0]
+    suhu = data["temp_C"]
+    terasa = data["FeelsLikeC"]
+    kelembapan = data["humidity"]
+    kondisi = data["weatherDesc"][0]["value"]
 
-try:
-    curl_proc = subprocess.run(
-        ["curl", "-s", url],
-        capture_output=True,
-        text=True,
-        check=True
+    info = (
+        f"[bold yellow]Kondisi    :[/bold yellow] {kondisi}\n"
+        f"[bold yellow]Suhu       :[/bold yellow] {suhu}°C (Terasa seperti {terasa}°C)\n"
+        f"[bold yellow]Kelembapan :[/bold yellow] {kelembapan}%"
     )
-
-    if not curl_proc.stdout.strip():
-        print("\nGagal mengambil data. Pastikan koneksi internet aktif.")
-    else:
-        jq_proc = subprocess.run(
-            ["jq", "-r", jq_filter],
-            input=curl_proc.stdout,
-            capture_output=True,
-            text=True,
-            check=True
-        )
-        print(f"\n--- Cuaca di {kota.title()} ---")
-        for baris in jq_proc.stdout.splitlines()[1:]:
-            print(baris)
-
-except subprocess.CalledProcessError:
-    print("\nKota tidak ditemukan atau terjadi gangguan pada layanan cuaca.")
-except Exception as e:
-    print(f"\nTerjadi kesalahan: {e}")
+    console.print(Panel(info, title=f"[bold green]Cuaca Saat Ini: {kota.title()}[/bold green]", border_style="blue", expand=False))
+else:
+    console.print("[bold red]Gagal mengambil data cuaca.[/bold red]")

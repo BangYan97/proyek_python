@@ -1,19 +1,27 @@
-import json
-import subprocess
+import requests
+from rich.console import Console
+from rich.panel import Panel
+from rich.prompt import Prompt
+from rich.table import Table
 
-username = input("Masukkan username GitHub: ").strip() or "BangYan97"
-url = f"https://api.github.com/users/{username}"
+console = Console()
+username = Prompt.ask("Masukkan username GitHub", default="BangYan97")
 
-hasil = subprocess.run(["curl", "-s", url], capture_output=True, text=True)
-data = json.loads(hasil.stdout)
+with console.status(f"[bold cyan]Mengambil data {username}...[/bold cyan]"):
+    res = requests.get(f"https://api.github.com/users/{username}")
 
-if "message" in data and data["message"] == "Not Found":
-    print("Username tidak ditemukan.")
+if res.status_code == 200:
+    data = res.json()
+    table = Table(show_header=False, box=None)
+    table.add_column("Field", style="bold yellow")
+    table.add_column("Value", style="white")
+
+    table.add_row("Nama", str(data.get("name") or "-"))
+    table.add_row("Username", data.get("login", "-"))
+    table.add_row("Repo Publik", str(data.get("public_repos", 0)))
+    table.add_row("Followers", str(data.get("followers", 0)))
+    table.add_row("Bio", str(data.get("bio") or "-"))
+
+    console.print(Panel(table, title=f"[bold green]Profil GitHub: {username}[/bold green]", border_style="cyan", expand=False))
 else:
-    print("\n--- Info Profil GitHub ---")
-    print("Username    :", data.get("login"))
-    print("Nama        :", data.get("name") or "(Belum diisi)")
-    print("Repo Publik :", data.get("public_repos"))
-    print("Followers   :", data.get("followers"))
-    print("Following   :", data.get("following"))
-
+    console.print(f"[bold red]Gagal! User '{username}' tidak ditemukan.[/bold red]")
