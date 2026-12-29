@@ -12,6 +12,8 @@ Kumpulan skrip CLI Python interaktif buatan **BangYan97** yang dijalankan di Ter
 6. **Catatan Harian (`catatan.py`)** – Menulis, melihat, dan mengelola catatan langsung dari terminal.
 7. **Cek IP & Info Koneksi (`cek_ip.py`)** – Menampilkan alamat IP publik, ISP/operator, lokasi, dan zona waktu melalui `ip-api.com`.
 8. **Cek Jadwal Sholat (`jadwal_sholat.py`)** – Menampilkan jadwal sholat harian berdasarkan kota (default: Bima) menggunakan API gratis Aladhan.
+9. **Timer / Pomodoro (`pomodoro.py`)** - Timer fokus kerja dan istirahat dengan hitung mundur interaktif di terminal.
+
 
 ## Cara Instalasi & Menjalankan
 
@@ -20,4 +22,3 @@ pip install -r requirements.txt
 python main.py
 
 ```
-9. Timer / Pomodoro (`pomodoro.py`) - Timer fokus kerja dan istirahat dengan hitung mundur interaktif di terminal.
