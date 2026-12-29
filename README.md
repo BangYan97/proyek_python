@@ -1,8 +1,15 @@
-# Proyek Python Pertama
+# Proyek Python Termux
 
-Kumpulan proyek belajar Python pertama menggunakan Termux.
+Kumpulan skrip latihan Python yang dibuat dan dijalankan langsung di Termux.
 
-## Daftar File
-- **halo.py** - Program sapaan sederhana.
-- **kalkulator.py** - Program kalkulator dasar dengan perulangan.
-- **kasir.py** - Program simulasi kasir.
+## Daftar Skrip
+- `halo.py` — Program Python pertama.
+- `kalkulator.py` — Kalkulator CLI sederhana dengan perulangan.
+- `kasir.py` — Simulasi kasir sederhana.
+- `cek_github.py` — Mengecek info profil GitHub menggunakan `curl` dan API GitHub.
+
+## Cara Menjalankan
+```bash
+python nama_file.py
+```
+
