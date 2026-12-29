@@ -1,15 +1,22 @@
-Kumpulan skrip latihan Python yang dibuat dan dijalankan langsung di Termux.
+# Proyek Python - Bang Yan
 
-## Daftar Skrip
+Kumpulan script Python sederhana yang dibuat dan dijalankan langsung di Termux (Android).
+
+## Daftar Program
+- `main.py` — Menu utama interaktif berbasis `rich` untuk menjalankan semua program.
+- `kalkulator.py` — Kalkulator sederhana.
+- `kasir.py` — Aplikasi kasir sederhana.
+- `buat_password.py` — Pembuat password acak (panjang, angka, dan simbol bisa diatur).
+- `cek_github.py` — Cek profil GitHub menggunakan API (`requests` + `rich`).
+- `cek_cuaca.py` — Cek cuaca real-time menggunakan `wttr.in` (`requests` + `rich`).
 - `halo.py` — Program Python pertama.
-- `kalkulator.py` — Kalkulator CLI sederhana dengan perulangan.
-- `kasir.py` — Simulasi kasir sederhana.
-- `cek_github.py` — Mengecek info profil GitHub menggunakan `curl` dan API GitHub.
-- `buat_password.py` — Generator kata sandi acak yang aman dengan opsi angka dan simbol.
-- `cek_cuaca.py` — Mengecek cuaca secara real-time menggunakan `curl`, `jq`, dan API `wttr.in`.
+
+## Instalasi
+```bash
+pip install -r requirements.txt
+```
 
 ## Cara Menjalankan
 ```bash
-python nama_file.py
-
+python main.py
 ```
