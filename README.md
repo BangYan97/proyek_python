@@ -1,23 +1,22 @@
-# Proyek Python - Bang Yan
+# Proyek Python (`proyek_python`)
 
-Kumpulan script Python sederhana yang dibuat dan dijalankan langsung di Termux (Android).
+Kumpulan skrip CLI Python interaktif buatan **BangYan97** yang dijalankan di Termux dengan tampilan antarmuka modern menggunakan library `rich` dan `requests`.
 
-## Daftar Program
-- `main.py` — Menu utama interaktif berbasis `rich` untuk menjalankan semua program.
-- `kalkulator.py` — Kalkulator sederhana.
-- `kasir.py` — Aplikasi kasir sederhana.
-- `buat_password.py` — Pembuat password acak (panjang, angka, dan simbol bisa diatur).
-- `cek_github.py` — Cek profil GitHub menggunakan API (`requests` + `rich`).
-- `cek_cuaca.py` — Cek cuaca real-time menggunakan `wttr.in` (`requests` + `rich`).* `catatan.py` — Catatan harian / To-Do List berbasis `rich` dengan penyimpanan JSON._ `catatan.py` — Catatan harian / To-Do List berbasis `rich` dengan penyimpanan JSON.
-- `catatan.py` — Catatan harian / To-Do List berbasis `rich` dengan penyimpanan JSON.
-- `halo.py` — Program Python pertama.
+## Daftar Fitur
 
-## Instalasi
+1. **Kalkulator Sederhana (`kalkulator.py`)** – Operasi hitung dasar dengan antarmuka interaktif.
+2. **Kasir Sederhana (`kasir.py`)** – Menghitung total belanja dan kembalian.
+3. **Pembuat Password (`buat_password.py`)** – Menghasilkan kata sandi acak yang kuat.
+4. **Cek Profil GitHub (`cek_github.py`)** – Menampilkan informasi akun GitHub melalui GitHub API.
+5. **Cek Cuaca (`cek_cuaca.py`)** – Menampilkan informasi cuaca terkini berdasarkan lokasi.
+6. **Catatan Harian (`catatan.py`)** – Menulis, melihat, dan mengelola catatan langsung dari terminal.
+7. **Cek IP & Info Koneksi (`cek_ip.py`)** – Menampilkan alamat IP publik, ISP/operator, lokasi, dan zona waktu melalui `ip-api.com`.
+8. **Cek Jadwal Sholat (`jadwal_sholat.py`)** – Menampilkan jadwal sholat harian berdasarkan kota (default: Bima) menggunakan API gratis Aladhan.
+
+## Cara Instalasi & Menjalankan
+
 ```bash
 pip install -r requirements.txt
-```
-
-## Cara Menjalankan
-```bash
 python main.py
+
 ```
