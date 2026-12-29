@@ -7,9 +7,10 @@ Kumpulan skrip latihan Python yang dibuat dan dijalankan langsung di Termux.
 - `kalkulator.py` — Kalkulator CLI sederhana dengan perulangan.
 - `kasir.py` — Simulasi kasir sederhana.
 - `cek_github.py` — Mengecek info profil GitHub menggunakan `curl` dan API GitHub.
+- `buat_password.py` — Generator kata sandi acak yang aman dengan opsi angka dan simbol.
 
 ## Cara Menjalankan
 ```bash
 python nama_file.py
-```
 
+```
