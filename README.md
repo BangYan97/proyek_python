@@ -2,20 +2,20 @@
 
 Kumpulan skrip CLI Python interaktif buatan **BangYan97** yang dijalankan di Termux dengan tampilan antarmuka modern menggunakan library `rich` dan `requests`.
 
-## Daftar Fitur
+## Daftar Menu
 
-1. **Kalkulator Sederhana (`kalkulator.py`)** – Operasi hitung dasar dengan antarmuka interaktif.
-2. **Kasir Sederhana (`kasir.py`)** – Menghitung total belanja dan kembalian.
-3. **Pembuat Password (`buat_password.py`)** – Menghasilkan kata sandi acak yang kuat.
-4. **Cek Profil GitHub (`cek_github.py`)** – Menampilkan informasi akun GitHub melalui GitHub API.
-5. **Cek Cuaca (`cek_cuaca.py`)** – Menampilkan informasi cuaca terkini berdasarkan lokasi.
-6. **Catatan Harian (`catatan.py`)** – Menulis, melihat, dan mengelola catatan langsung dari terminal.
-7. **Cek IP & Info Koneksi (`cek_ip.py`)** – Menampilkan alamat IP publik, ISP/operator, lokasi, dan zona waktu melalui `ip-api.com`.
-8. **Cek Jadwal Sholat (`jadwal_sholat.py`)** – Menampilkan jadwal sholat harian berdasarkan kota (default: Bima) menggunakan API gratis Aladhan.
-9. **Timer / Pomodoro (`pomodoro.py`)** - Timer fokus kerja dan istirahat dengan hitung mundur interaktif di terminal.
+1. `kalkulator.py` - Kalkulator sederhana
+2. `kasir.py` - Aplikasi kasir
+3. `buat_password.py` - Pembuat password acak
+4. `cek_github.py` - Cek profil GitHub
+5. `cek_cuaca.py` - Cek informasi cuaca
+6. `catatan.py` - Aplikasi catatan
+7. `cek_ip.py` - Cek alamat IP
+8. `jadwal_sholat.py` - Cek jadwal sholat
+9. `pomodoro.py` - Timer Pomodoro
+10. `build_ml.py` - Database build item & emblem MLBB (`data_ml.json`)
 
-
-## Cara Instalasi & Menjalankan
+## Cara Menjalankan
 
 ```bash
 pip install -r requirements.txt
