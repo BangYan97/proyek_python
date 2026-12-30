@@ -1,0 +1,67 @@
+{
+  "chou": {
+    "role": "Fighter / Roam",
+    "spell": "Flicker",
+    "emblem": "Assassin (Rupture, Master Assassin, Lethal Ignition)",
+    "items": [
+      "Tough Boots",
+      "Blade of the Heptaseas",
+      "Hunter Strike",
+      "Blade of Despair",
+      "Malefic Roar",
+      "Immortality"
+    ]
+  },
+  "gusion": {
+    "role": "Assassin / Mid",
+    "spell": "Execute / Retribution",
+    "emblem": "Assassin (Rupture, Weapons Master, Lethal Ignition)",
+    "items": [
+      "Arcane Boots",
+      "Genius Wand",
+      "Holy Crystal",
+      "Glowing Wand",
+      "Divine Glaive",
+      "Winter Crown"
+    ]
+  },
+  "layla": {
+    "role": "Marksman",
+    "spell": "Flicker / Sprint",
+    "emblem": "Marksman (Swift, Weapons Master, Quantum Charge)",
+    "items": [
+      "Swift Boots",
+      "Windtalker",
+      "Berserker's Fury",
+      "Malefic Roar",
+      "Haas's Claws",
+      "Blade of Despair"
+    ]
+  },
+  "paquito, granger, xavier": {
+    "role": "Exp Line ,Gold Line ,Mid Line",
+    "spell": "Flicker",
+    "emblem": "Rupture,Festival of Blood,Killing Spree, Brave Smite, Lethal Ignition",
+    "items": [
+      "Tough Boots,Hunter Strike,War Axe,Queen's Wings,Malefic Roar,Brute Force Breastplate",
+      "Sky Piercer,Hunter Strike,War Axe,Queen's Wings,Blade of Despair,Winter Crown",
+      "Arcane Boots,Enchanted Talisman,Lightning Truncheon,Sky Piercer,Holy Crystal,Divine Glaive",
+      "0",
+      "",
+      ""
+    ]
+  },
+  "paquito": {
+    "role": "Exp",
+    "spell": "Flicker",
+    "emblem": "Rupture,Festival of Blood,Killing Spree, Brave Smite, Lethal Ignitio",
+    "items": [
+      "\u200bTough Boots",
+      "\u200bHunter Strike",
+      "\u200bWar Axe",
+      "\u200bQueen's Wings",
+      "\u200bMalefic Roar",
+      "\u200bBrute Force Breastplate"
+    ]
+  }
+}

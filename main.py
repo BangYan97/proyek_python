@@ -17,6 +17,7 @@ MENU = {
     "7": ("Cek IP & Koneksi", "cek_ip.py"),
     "8": ("Jadwal Sholat", "jadwal_sholat.py"),
     "9": ("Timer / Pomodoro", "pomodoro.py"),
+   "10": ("Build Item & Emblem MLBB", "build_ml.py"),
 }
 
 def main():
